@@ -1,0 +1,10 @@
+First excess moment M = Matrix([[1/4, 1/4, -1/4, -1/4]])
+Centered second excess moment N = Matrix([[3/4, 3/4, -3/2, -3/2]])
+Unit-circle tensor factorization and second-moment condition: exact
+q1, q2 = Matrix([[1/2, -3/4, 0, 0]]) Matrix([[0, 0, -1/2, -3/4]])
+Two independent squared norms = 13/16; hence m1=m2=31/4.
+signs (1, 1) rank 2 natural occupation characteristic polynomial: v**2*(14884*v**2 - 14884*v + 3481)/14884
+signs (1, -1) rank 3 natural occupation characteristic polynomial: v*(366*v - 55)*(22326*v**2 - 18971*v + 2464)/8171316
+signs (-1, 1) rank 3 natural occupation characteristic polynomial: v*(366*v - 55)*(22326*v**2 - 18971*v + 2464)/8171316
+signs (-1, -1) rank 2 natural occupation characteristic polynomial: v**2*(14884*v**2 - 14884*v + 3481)/14884
+PASS. Exactly four ordered-by-contact site-axis realizations; exactly two occupation spectra.

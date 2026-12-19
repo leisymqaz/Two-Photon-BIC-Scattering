@@ -1,0 +1,4 @@
+# Tested with CPython 3.12; no network or external data needed after installation.
+numpy==2.3.5
+matplotlib==3.10.8
+sympy==1.14.0

@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "center": 0.438,
+  "quadrature_forward": 2401,
+  "quadrature_decode": 2053,
+  "one_photon_order": 3,
+  "models": [
+    {
+      "model": 1,
+      "center_leading_minors": [
+        -0.75386584123217,
+        0.6264657798230832
+      ],
+      "exact_center_rank": 2,
+      "boundary_determinant_formula": "exact at two check nodes",
+      "visible_order": 5,
+      "I_B_left_right": [
+        2,
+        3
+      ],
+      "dark_steps": [
+        {
+          "energy": 0.43799999999821604,
+          "multiplicity": 1,
+          "distance_to_free_pole": 0.14836635415571664,
+          "distance_to_visible_pole": 0.8093232617247441,
+          "positive_inertia_bracket_1e-4": [
+            2,
+            3
+          ]
+        }
+      ],
+      "heldout_S2_relative_max": 1.2187290954284178e-12,
+      "sigma3_log_slopes": [
+        1.0000049160916638,
+        0.999995083303974
+      ]
+    },
+    {
+      "model": 2,
+      "center_leading_minors": [
+        -0.75386584123217,
+        0.6264657798230832
+      ],
+      "exact_center_rank": 2,
+      "boundary_determinant_formula": "exact at two check nodes",
+      "visible_order": 6,
+      "I_B_left_right": [
+        2,
+        2
+      ],
+      "dark_steps": [],
+      "heldout_S2_relative_max": 1.2652575280584011e-12,
+      "sigma3_log_slopes": [
+        1.999932617731358,
+        2.0000674059532524
+      ]
+    }
+  ]
+}

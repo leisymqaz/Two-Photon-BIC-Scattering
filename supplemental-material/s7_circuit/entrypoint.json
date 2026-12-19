@@ -1,0 +1,1 @@
+[["electrostatic","electrostatic/run.py",["--out","{out}/electrostatic"]],["transmon","transmon_check.py",["{out}/transmon.json"]]]

@@ -1,0 +1,4 @@
+Core replay reference machine: Linux, Python 3.12, NumPy 2.3.5,
+SciPy 1.17.0, Matplotlib 3.10.8, SymPy 1.14.0.
+Source and packaged records are local and need no remote service.
+A network connection is needed only if dependencies must be installed.

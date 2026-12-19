@@ -1,0 +1,48 @@
+{
+  "port_net_inertia": [
+    {
+      "candidate": -1.5,
+      "offset": 0.001,
+      "minimum_abs_eigenvalue": 2.650008586122381e-08,
+      "count_interval": [
+        0,
+        0
+      ]
+    },
+    {
+      "candidate": -1.5,
+      "offset": 0.0001,
+      "minimum_abs_eigenvalue": 2.6679630625912216e-10,
+      "count_interval": [
+        -1,
+        1
+      ]
+    }
+  ],
+  "boundary_sign_gaps": [
+    {
+      "model": "I",
+      "energies": [
+        0.437,
+        0.439
+      ],
+      "signed_nearest_eigenvalues": [
+        0.0002588149890934232,
+        -0.00025812075180615805
+      ],
+      "min_abs_gap": 0.00025812075180615805
+    },
+    {
+      "model": "II",
+      "energies": [
+        0.437,
+        0.439
+      ],
+      "signed_nearest_eigenvalues": [
+        4.584125528940307e-06,
+        4.759185073100453e-06
+      ],
+      "min_abs_gap": 4.584125528940307e-06
+    }
+  ]
+}

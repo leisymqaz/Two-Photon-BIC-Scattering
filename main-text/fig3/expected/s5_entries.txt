@@ -1,0 +1,7 @@
+(1, 1): rank=2, Tr(XX*)=122, purity=3961/7442
+(-1, 1): rank=3, Tr(XX*)=122, purity=35089/66978
+(-1, -1): rank=2, Tr(XX*)=122, purity=3961/7442
+(1, -1): rank=3, Tr(XX*)=122, purity=35089/66978
+Squared Frobenius distance V(++), V(-+): 385/9
+SI S5 principal minors of 3X: -69-12i sqrt(35); 1680+276i sqrt(35).
+PASS

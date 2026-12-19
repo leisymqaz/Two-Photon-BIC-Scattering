@@ -1,0 +1,25 @@
+{
+  "Kerr_A_MHz": [
+    -96.03668560543156,
+    -91.9904270230436,
+    -95.03465561120174
+  ],
+  "r_A": [
+    0.9904865503300487,
+    0.990690580054146,
+    0.9905370878619684
+  ],
+  "site1_control_shift_MHz": 19.00000000007276,
+  "one_excitation_ranks": [
+    4,
+    4
+  ],
+  "pair_ranks": [
+    9,
+    10
+  ],
+  "minimum_mutual_capacitance_fF": 0.0007142891504255546,
+  "pair_eigen_residual_MHz": 1.1457639576413079e-10,
+  "one_particle_block_difference_MHz": 7.275957614183426e-12,
+  "sufficient_auxiliary_transverse_fraction_for_10kHz": 0.012188429971086925
+}

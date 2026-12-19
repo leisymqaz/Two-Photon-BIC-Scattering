@@ -1,0 +1,197 @@
+{
+  "name": "four ideal conductors in grounded vacuum enclosure; charge/energy independent of commercial software",
+  "units": "fF",
+  "order": [
+    "left",
+    "center",
+    "right",
+    "bus"
+  ],
+  "recommended_raw_result": "run/C_L3.json",
+  "edge_graded_sensitivity_comparison": "edge_check/C_L3.json",
+  "max_rel_intergrid_change_at_finest": 0.009300166825719887,
+  "edge_graded_vs_baseline_abs_fractional_change_by_entry": [
+    [
+      0.005011327661064366,
+      0.00930016668035149,
+      0.0031470855547705333,
+      0.006174248935352561
+    ],
+    [
+      0.009300166825719887,
+      0.005240044988234647,
+      0.009300166825711777,
+      0.006048419832321156
+    ],
+    [
+      0.0031470855547681064,
+      0.009300166680345914,
+      0.005011327661062361,
+      0.006174248935348274
+    ],
+    [
+      0.0061742489682724425,
+      0.006048419837065378,
+      0.006174248968264062,
+      0.003546601494305787
+    ]
+  ],
+  "repeat_baseline_abs_change_fF": 3.3306690738754696e-16,
+  "mesh_step_changes_are_not_error_bounds": true,
+  "baseline": [
+    {
+      "level": 0,
+      "free_nodes": 3648,
+      "max_rel_change_vs_previous": null,
+      "charge_energy_max_difference_fF": 2.1094237467877974e-15,
+      "reciprocity_abs_fF": 1.5265566588595902e-16,
+      "maximum_charge_imbalance_including_shield_fC": 8.881784197001252e-16,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.5,
+        0.1499999999999999,
+        0.17499999999999993
+      ],
+      "max_spacing_um": [
+        1.1592278849748374,
+        1.2572611242333211,
+        1.0281422739549457
+      ]
+    },
+    {
+      "level": 1,
+      "free_nodes": 34215,
+      "max_rel_change_vs_previous": 0.3312108061997782,
+      "charge_energy_max_difference_fF": 6.168676680573526e-13,
+      "reciprocity_abs_fF": 6.857153733719201e-13,
+      "maximum_charge_imbalance_including_shield_fC": 3.9468428525424315e-13,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.25,
+        0.07499999999999996,
+        0.08749999999999991
+      ],
+      "max_spacing_um": [
+        0.5796139424874189,
+        0.6286305621166606,
+        0.5140711369774729
+      ]
+    },
+    {
+      "level": 2,
+      "free_nodes": 293739,
+      "max_rel_change_vs_previous": 0.10595937418993949,
+      "charge_energy_max_difference_fF": 3.4475200472172673e-13,
+      "reciprocity_abs_fF": 3.2228386626087513e-13,
+      "maximum_charge_imbalance_including_shield_fC": 3.936850845320805e-13,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.125,
+        0.03749999999999987,
+        0.043749999999999956
+      ],
+      "max_spacing_um": [
+        0.28980697124370947,
+        0.3143152810583305,
+        0.25703556848873665
+      ]
+    },
+    {
+      "level": 3,
+      "free_nodes": 2429883,
+      "max_rel_change_vs_previous": 0.036437526461292016,
+      "charge_energy_max_difference_fF": 7.142758606804023e-13,
+      "reciprocity_abs_fF": 1.1738249261483702e-12,
+      "maximum_charge_imbalance_including_shield_fC": 3.018141292443488e-12,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.0625,
+        0.018749999999999822,
+        0.021874999999999978
+      ],
+      "max_spacing_um": [
+        0.14490348562185495,
+        0.15715764052916548,
+        0.12851778424436855
+      ]
+    }
+  ],
+  "edge_graded": [
+    {
+      "level": 0,
+      "free_nodes": 3648,
+      "max_rel_change_vs_previous": null,
+      "charge_energy_max_difference_fF": 5.828670879282072e-16,
+      "reciprocity_abs_fF": 4.163336342344337e-17,
+      "maximum_charge_imbalance_including_shield_fC": 5.551115123125783e-16,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.25319445754443226,
+        0.1499999999999999,
+        0.17499999999999993
+      ],
+      "max_spacing_um": [
+        1.579956500334649,
+        1.6425593553619873,
+        1.2563456065819176
+      ]
+    },
+    {
+      "level": 1,
+      "free_nodes": 34215,
+      "max_rel_change_vs_previous": 0.412353362210406,
+      "charge_energy_max_difference_fF": 1.04848074666819e-12,
+      "reciprocity_abs_fF": 1.6115164758190303e-12,
+      "maximum_charge_imbalance_including_shield_fC": 2.8967939158519584e-12,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.09070482096284671,
+        0.05304536328912346,
+        0.06188625717064422
+      ],
+      "max_spacing_um": [
+        0.7899782501673247,
+        0.8212796776809941,
+        0.6956285748843414
+      ]
+    },
+    {
+      "level": 2,
+      "free_nodes": 293739,
+      "max_rel_change_vs_previous": 0.11378501797536589,
+      "charge_energy_max_difference_fF": 2.484568106808638e-12,
+      "reciprocity_abs_fF": 2.1224133561759118e-12,
+      "maximum_charge_imbalance_including_shield_fC": 4.827471755675106e-12,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.03328066476702407,
+        0.01846682853017456,
+        0.02154463328520373
+      ],
+      "max_spacing_um": [
+        0.40301410140889793,
+        0.4324829557724712,
+        0.3567978138051364
+      ]
+    },
+    {
+      "level": 3,
+      "free_nodes": 2429883,
+      "max_rel_change_vs_previous": 0.030981177471601815,
+      "charge_energy_max_difference_fF": 1.867936361144018e-12,
+      "reciprocity_abs_fF": 1.7088830350786566e-12,
+      "maximum_charge_imbalance_including_shield_fC": 3.84481335657938e-12,
+      "plate_relative_error": 8.881784197001252e-16,
+      "min_spacing_um": [
+        0.012391266910215748,
+        0.00662066714147902,
+        0.007724111665058819
+      ],
+      "max_spacing_um": [
+        0.20252444379044832,
+        0.2190689145574236,
+        0.17954200675490517
+      ]
+    }
+  ]
+}

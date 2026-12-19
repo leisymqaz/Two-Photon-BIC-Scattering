@@ -1,0 +1,22 @@
+{
+  "section": "D08.5 S6; data for Fig. S5(a,b)",
+  "gamma_phi": 0.0005,
+  "shape": [
+    481,
+    6,
+    3,
+    3
+  ],
+  "quadrature_total_energy_nodes": 448,
+  "max_abs_matrix_difference": 0.0,
+  "min_abs_ratio_denominator": 2.0342606477602716e-06,
+  "simulated_scans_per_setting": 2048,
+  "simulated_rows": 12,
+  "max_abs_receiver_quantile_difference": 0.0,
+  "receiver_ordinary_vs_near_dark_note": "A finite-band crossing-like call alone does not identify a strict BIC.",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

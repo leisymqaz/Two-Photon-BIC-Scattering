@@ -1,0 +1,298 @@
+{
+  "source_matrix_sha256": "4dd9e95e40441e82be72a0173732c2f6cb31745f245079c7b817556bebf1ec24",
+  "circuit": {
+    "order": [
+      "left",
+      "right",
+      "center",
+      "bus"
+    ],
+    "C_fF_before_spatial_symmetrization": [
+      [
+        0.1515153417780185,
+        -5.231935868737644e-06,
+        -0.0011973705047695327,
+        -0.08068365579836875
+      ],
+      [
+        -5.231935868737644e-06,
+        0.15151534177801837,
+        -0.001197370504769527,
+        -0.08068365579836857
+      ],
+      [
+        -0.0011973705047857535,
+        -0.001197370504785748,
+        0.15147744062271717,
+        -0.0858469558183904
+      ],
+      [
+        -0.08068365579932202,
+        -0.0806836557993214,
+        -0.08584695581956422,
+        0.7701314889728563
+      ]
+    ],
+    "C_fF_after_spatial_symmetrization": [
+      [
+        0.15151534177801843,
+        -5.231935868737644e-06,
+        -0.0011973705047776404,
+        -0.08068365579884519
+      ],
+      [
+        -5.231935868737644e-06,
+        0.15151534177801843,
+        -0.0011973705047776404,
+        -0.08068365579884519
+      ],
+      [
+        -0.0011973705047776404,
+        -0.0011973705047776404,
+        0.15147744062271717,
+        -0.0858469558189773
+      ],
+      [
+        -0.08068365579884519,
+        -0.08068365579884519,
+        -0.0858469558189773,
+        0.7701314889728563
+      ]
+    ],
+    "raw_mirror_max_over_largest_element": 5.225806919846697e-16,
+    "C0_fF": 215.2247702739903,
+    "ideal_uniform_length_scale": 0.6031694546716238,
+    "design_ground_shunts_fF": [
+      215.13338084791565,
+      215.13338084791565,
+      215.13340370873482,
+      214.7602504837611
+    ],
+    "couplings_MHz": [
+      [
+        0.0,
+        3.6656374412736007e-05,
+        0.008389105416249286,
+        0.5652917715645446
+      ],
+      [
+        3.6656374412736007e-05,
+        0.0,
+        0.008389105416249286,
+        0.5652917715645446
+      ],
+      [
+        0.008389105416249286,
+        0.008389105416249286,
+        0.0,
+        0.6014672644397883
+      ],
+      [
+        0.5652917715645446,
+        0.5652917715645446,
+        0.6014672644397883,
+        0.0
+      ]
+    ],
+    "u_MHz": 3.6656374412736007e-05,
+    "v_MHz": 0.008389105416249286,
+    "w_MHz": [
+      0.5652917715645446,
+      0.5652917715645446,
+      0.6014672644397883
+    ],
+    "reference_frequency_MHz": 5000.0,
+    "mean_w_design_target_MHz": 0.5773502691896258
+  },
+  "cases": {
+    "native": {
+      "h_MHz": [
+        [
+          -1.0,
+          3.6656374412736007e-05,
+          0.008389105416249286
+        ],
+        [
+          3.6656374412736007e-05,
+          0.0,
+          0.008389105416249286
+        ],
+        [
+          0.008389105416249286,
+          0.008389105416249286,
+          1.0
+        ]
+      ],
+      "w_MHz": [
+        0.5652917715645446,
+        0.5652917715645446,
+        0.6014672644397883
+      ],
+      "onsite_Kerr_MHz": [
+        2.0,
+        1.0,
+        -2.0
+      ],
+      "lead_hopping_MHz": 2.0,
+      "one_particle_edge_margin_MHz": 2.768888445978482,
+      "single_particle_cyclic_smin": 0.37298136959808664,
+      "direct_dark_certificate": {
+        "exact_rank": 6,
+        "dark_count": 0,
+        "prime": 13,
+        "sqrt3_mod_prime": 4,
+        "field": "Q(sqrt(3)) for the serialized discretized C",
+        "dark_energies": []
+      },
+      "unitary_dynamics": {
+        "time_us": 10.345071300973197,
+        "both_core_fraction": 0.22046324034117198,
+        "lead_300_vs_330_max_abs_core_amplitude": 0.0,
+        "chebyshev_tail": 7.292385842571181e-13
+      },
+      "scattering": {
+        "protocol": "fixed device study energy schedule; noise-free synthetic connected plane-wave scattering kernels, not lab data",
+        "single_fit": 20,
+        "single_heldout": 5,
+        "pair_fit": 12,
+        "pair_heldout": 3,
+        "port_matrix_shape": [
+          3,
+          3
+        ],
+        "single_holdout_max_absolute": 7.189189702641759e-15,
+        "pair_holdout_max_relative": 1.864813843421776e-13,
+        "sigma6_relative": 4.106615161511462e-05,
+        "spectrum_relative": [
+          1.0,
+          0.8007728279850022,
+          0.7650169424031471,
+          0.6008436086751423,
+          0.10163703958432453,
+          4.106615161511462e-05,
+          1.6067773381678962e-14,
+          1.3825249574762293e-14,
+          1.231557125431362e-14,
+          6.291972965506192e-15,
+          4.4249330715221364e-15,
+          2.0321523272948343e-15,
+          6.028440327560971e-16,
+          5.291939181164158e-16,
+          2.649223112347557e-16,
+          1.5392222924391302e-16,
+          2.796317432980288e-17,
+          1.7667182102294588e-18
+        ],
+        "rank_cutoff": 1e-07,
+        "visible_order": 6,
+        "dark_count": 0,
+        "dark_steps": [],
+        "quadrature_checks": {
+          "two_body_convolution_40_vs_64_max_relative": 6.98990039921239e-15,
+          "one_body_spectral_mass_max_error": 6.24679505986032e-15
+        }
+      }
+    },
+    "ideally_canceled": {
+      "h_MHz": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "w_MHz": [
+        0.5652917715645446,
+        0.5652917715645446,
+        0.6014672644397883
+      ],
+      "onsite_Kerr_MHz": [
+        2.0,
+        1.0,
+        -2.0
+      ],
+      "lead_hopping_MHz": 2.0,
+      "one_particle_edge_margin_MHz": 2.7733289726196446,
+      "single_particle_cyclic_smin": 0.3757734907842959,
+      "direct_dark_certificate": {
+        "exact_rank": 5,
+        "dark_count": 1,
+        "prime": 13,
+        "sqrt3_mod_prime": 4,
+        "field": "Q(sqrt(3)) for the serialized discretized C",
+        "dark_energies": [
+          0.0
+        ]
+      },
+      "unitary_dynamics": {
+        "time_us": 10.345071300973197,
+        "both_core_fraction": 0.21998566600265337,
+        "lead_300_vs_330_max_abs_core_amplitude": 0.0,
+        "chebyshev_tail": 4.648898582696773e-13
+      },
+      "scattering": {
+        "protocol": "fixed device study energy schedule; noise-free synthetic connected plane-wave scattering kernels, not lab data",
+        "single_fit": 20,
+        "single_heldout": 5,
+        "pair_fit": 12,
+        "pair_heldout": 3,
+        "port_matrix_shape": [
+          3,
+          3
+        ],
+        "single_holdout_max_absolute": 6.311693569372732e-15,
+        "pair_holdout_max_relative": 2.1831737377979944e-13,
+        "sigma6_relative": 1.594607288064085e-14,
+        "spectrum_relative": [
+          1.0,
+          0.7940260938567083,
+          0.7559498923862824,
+          0.534851852275871,
+          0.10507938615827041,
+          1.594607288064085e-14,
+          1.5004149043753987e-14,
+          1.354839150700441e-14,
+          1.0892052381641411e-14,
+          5.8315245048137165e-15,
+          4.397447024643032e-15,
+          1.746203384078752e-15,
+          9.961895685691444e-16,
+          3.1662771904227267e-16,
+          1.1484411058192246e-16,
+          6.676266049763604e-17,
+          5.0674347081824994e-17,
+          3.8007599999146127e-17
+        ],
+        "rank_cutoff": 1e-07,
+        "visible_order": 5,
+        "dark_count": 1,
+        "dark_steps": [
+          {
+            "energy": 4.723206879146469e-11,
+            "multiplicity": 1,
+            "distance_to_free_pole": 4.7230958568440066e-11,
+            "distance_to_visible_pole": 4.723891268619525e-11,
+            "negative_inertia_bracket_1e-4": [
+              1,
+              2
+            ]
+          }
+        ],
+        "quadrature_checks": {
+          "two_body_convolution_40_vs_64_max_relative": 7.436424739507668e-15,
+          "one_body_spectral_mass_max_error": 5.8463834851058094e-15
+        }
+      }
+    }
+  }
+}

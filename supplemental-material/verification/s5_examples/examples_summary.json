@@ -1,0 +1,44 @@
+{
+  "s3_histories": [
+    {
+      "case": "A",
+      "dark_energy": 0.0,
+      "terminal_pair_probability": 0.2500005323938864
+    },
+    {
+      "case": "B",
+      "dark_energy": 1.0,
+      "terminal_pair_probability": 0.2500001073505252
+    },
+    {
+      "case": "C",
+      "dark_energy": null,
+      "terminal_pair_probability": 1.0781117476739432e-07
+    }
+  ],
+  "s3_trace_comparison": {
+    "at_0p21_relative_S2c_difference": 0.9786519046875141,
+    "blind": [
+      {
+        "model": "R",
+        "dark_energy": -1.0000000000405684,
+        "relative_heldout_max": 4.431467435186807e-12
+      },
+      {
+        "model": "S",
+        "dark_energy": -0.5000000000439003,
+        "relative_heldout_max": 3.6262499180549974e-12
+      }
+    ]
+  },
+  "s4_perturbations": {
+    "projector_energy_shift": 0.23,
+    "projector_scattering_relative_max": 4.980877513334786e-15,
+    "positive_detuning_1e_6": [
+      1e-06,
+      0.43800025000003495,
+      1.293738996744634e-13,
+      6.059992980138914e-06
+    ]
+  }
+}

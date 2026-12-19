@@ -1,0 +1,48 @@
+{
+  "sources_sha256": {
+    "field_y0_L3.npz": "351cbf2a0176e93a6f8dbc4b386a92e2089040da5ea61f203a37b85fc15bb46f",
+    "geometry.json": "48c2c355958fc227c443ef6ee47e71d6b4190a24d50e53ff5476ff2f3e1150e4",
+    "circuit_result.json": "3fb28cc9df43ea310a1cfdb039131e1e1a31f83fc2592c63f38194b408d4d005",
+    "native_retention.csv": "cfebe88bdadcf090b5d9ecf26ad96a30d97488d2225361c1122a59864f131e5b",
+    "ideally_canceled_retention.csv": "2bace19e1b53a5583b7106171244d77af699589ea14f0069ff7f2d0f56cc429c"
+  },
+  "width_mm": 178,
+  "field": "y=0 μm, left electrode 1 V: sqrt[(dV/dx)^2+(dV/dz)^2], V/m",
+  "field_grid_x_z": [
+    233,
+    113
+  ],
+  "c_visible_window_k": [
+    1,
+    10
+  ],
+  "total_modes_for_rank": {
+    "native": 18,
+    "ideally_canceled": 18
+  },
+  "inset_time_us": [
+    4.0,
+    10.345071300973197
+  ],
+  "cases": {
+    "native": {
+      "final_time_us": 10.345071300973197,
+      "final_retention_percent": 22.046324034117198,
+      "relative_sixth_sv": 4.106615161511462e-05,
+      "rank_cutoff": 1e-07,
+      "visible_order": 6,
+      "dark_count": 0,
+      "points": 261
+    },
+    "ideally_canceled": {
+      "final_time_us": 10.345071300973197,
+      "final_retention_percent": 21.998566600265338,
+      "relative_sixth_sv": 1.594607288064085e-14,
+      "rank_cutoff": 1e-07,
+      "visible_order": 5,
+      "dark_count": 1,
+      "points": 261
+    }
+  },
+  "artist_data_checked": true
+}

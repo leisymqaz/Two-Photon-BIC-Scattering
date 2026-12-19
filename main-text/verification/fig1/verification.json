@@ -1,0 +1,126 @@
+{
+  "panel_a_dark_state_residuals": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "first_boundary_moment_site_weights": [
+    1.5,
+    0.5,
+    -0.5,
+    -1.5
+  ],
+  "figure": "D08.5 Fig. 1 independent calculation",
+  "quadrature_order": 320,
+  "one_photon_calibration": {
+    "incident_energies": [
+      -3.65,
+      -2.9,
+      -2.05,
+      -0.87,
+      0.16,
+      1.31,
+      2.52,
+      3.58
+    ],
+    "poles": [
+      -2.7500000000000004,
+      -0.7500000000000008,
+      1.2500000000000002,
+      3.249999999999999
+    ],
+    "residues": [
+      0.2499999999999997,
+      0.2500000000000002,
+      0.24999999999999944,
+      0.2500000000000014
+    ]
+  },
+  "projections": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cases": [
+    {
+      "energy": 0.5,
+      "core_multiplicity": 6,
+      "contact_rank": 4,
+      "dark_multiplicity": 2,
+      "net_signed_jumps": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "log_slopes_minus_plus": [
+        2.0251308469855203,
+        1.9757199349733463
+      ],
+      "relative_quadrature_difference": [
+        2.7695290505391768e-11,
+        5.837996752688923e-12
+      ]
+    },
+    {
+      "energy": -1.5,
+      "core_multiplicity": 1,
+      "contact_rank": 1,
+      "dark_multiplicity": 0,
+      "net_signed_jumps": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "log_slopes_minus_plus": [
+        2.00013316686528,
+        2.000591030428511
+      ],
+      "relative_quadrature_difference": [
+        4.5220924782540806e-09,
+        1.1333673333169259e-08
+      ]
+    }
+  ],
+  "S2_rank_two_interaction": {
+    "g": [
+      4.0,
+      0.0,
+      -4.0,
+      0.0
+    ],
+    "net_signed_jumps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}
